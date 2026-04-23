@@ -4,6 +4,14 @@ Laboratorio de refactorización: de **Spaghetti Code** a un diseño limpio
 aplicando el patrón **Strategy** para encapsular reglas de descuento y
 el patrón **Command** para desacoplar la ejecución de pedidos.
 
+##Evidencias
+
+###Antes
+<img width="214" height="193" alt="image" src="https://github.com/user-attachments/assets/50f6e73f-04a2-444f-9a24-cd44157c5119" />
+###Despues
+<img width="323" height="207" alt="image" src="https://github.com/user-attachments/assets/b4b218ce-3673-4650-b6d9-e6af5c75c09e" />
+
+
 ## Arquitectura
 Main
 └── SelectorEstrategia ← un solo punto de decisión
